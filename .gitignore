@@ -1,0 +1,30 @@
+# Raw data with PII
+raw_data/
+*.csv
+*.xlsx
+*.xls
+
+# Personal identifying information
+*emails*
+*pii*
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+
+# Notes and drafts
+drafts/
+notes/
+scratch/
