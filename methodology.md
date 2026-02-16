@@ -4,7 +4,7 @@ This document details the complete survey instrument, drag category definitions,
 
 ## Survey Structure
 
-The DDI consists of 9 questions organized into three sections:
+The DDI consists of 9 questions organized into three sections. Of these, 8 are scored and 1 (team size) is used for cohort segmentation:
 
 1. **Team Context** (1 question) — Team size cohort
 2. **Five Drag Categories** (5 questions) — Binary yes/no indicators
@@ -275,14 +275,7 @@ DDI = Decision_Drag + Review_Drag + Infrastructure_Drag + Release_Drag + Debt_Dr
 
 ## Data Quality Criteria
 
-Survey responses are included in aggregate statistics if they meet these criteria:
-
-1. **Usable responses**: At least 8 of 9 questions answered and a valid total score present
-2. **Non-duplicate**: Unique submission ID
-3. **Valid patterns**: Response patterns consistent with real team behavior
-4. **Manual review**: Responses reviewed for spam, test submissions, or obvious gaming
-
-Internal test submissions are excluded from primary aggregate statistics. Any future comparative benchmarks will be labeled separately from respondent data.
+DDI publication rules for row validity, missing-value handling, and internal test exclusion are defined in [`data/schema.md`](./data/schema.md).
 
 ---
 

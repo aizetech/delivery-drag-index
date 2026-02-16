@@ -63,7 +63,7 @@ Note: one valid submission has missing unblock-speed value; percentages below us
 | 51-150 devs | 5 | 52.0 | 15-85 |
 | 150+ devs | 3 | 50.0 | 30-70 |
 
-Small teams (1-10) show lowest drag, likely due to fewer coordination points and direct communication paths. Mid-size teams (11-50) show highest average drag, suggesting rapid scaling challenges and process formalization lag. Scale-up teams (51-150) display high variance (15-85 range), indicating divergent approaches to delivery operations at this inflection point.
+Observed pattern in this preliminary sample: smaller teams show lower average drag, mid-size teams show higher average drag, and scale-up teams show wider variance. With small cohort sizes, treat this as directional signal rather than causal conclusion.
 
 ## Data quality policy
 
